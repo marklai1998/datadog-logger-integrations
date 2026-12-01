@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/marklai1998/datadog-logger-integrations/compare/v1.5.2...v2.0.0) (2026-12-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* the CommonJS build (dist/cjs) is removed and Node.js 18, 20 and 22 releases before 22.12 are no longer supported.
+
+### Features
+
+* ship ESM only and require Node.js 22.12+ ([#280](https://github.com/marklai1998/datadog-logger-integrations/issues/280)) ([86b2f3a](https://github.com/marklai1998/datadog-logger-integrations/commit/86b2f3a3086e3fd0534d22bf42db60d3b8db02c3))
+
 ## [1.5.2](https://github.com/marklai1998/datadog-logger-integrations/compare/v1.5.1...v1.5.2) (2025-10-24)
 
 
