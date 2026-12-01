@@ -5,93 +5,58 @@
   "files": [
     "dist"
   ],
-  "main": "dist/cjs/index.cjs",
-  "module": "dist/esm/index.mjs",
-  "types": "dist/esm/index.d.ts",
   "exports": {
     ".": {
-      "require": {
-        "types": "./dist/cjs/index.d.cts",
-        "default": "./dist/cjs/index.cjs"
-      },
-      "import": {
-        "types": "./dist/esm/index.d.ts",
-        "default": "./dist/esm/index.mjs"
-      }
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
     },
     "./bunyan": {
-      "require": {
-        "types": "./dist/cjs/bunyan/index.d.cts",
-        "default": "./dist/cjs/bunyan/index.cjs"
-      },
-      "import": {
-        "types": "./dist/esm/bunyan/index.d.ts",
-        "default": "./dist/esm/bunyan/index.mjs"
-      }
+      "types": "./dist/bunyan/index.d.mts",
+      "default": "./dist/bunyan/index.mjs"
     },
     "./consola": {
-      "require": {
-        "types": "./dist/cjs/consola/index.d.cts",
-        "default": "./dist/cjs/consola/index.cjs"
-      },
-      "import": {
-        "types": "./dist/esm/consola/index.d.ts",
-        "default": "./dist/esm/consola/index.mjs"
-      }
+      "types": "./dist/consola/index.d.mts",
+      "default": "./dist/consola/index.mjs"
     },
     "./electronLog": {
-      "require": {
-        "types": "./dist/cjs/electronLog/index.d.cts",
-        "default": "./dist/cjs/electronLog/index.cjs"
-      },
-      "import": {
-        "types": "./dist/esm/electronLog/index.d.ts",
-        "default": "./dist/esm/electronLog/index.mjs"
-      }
+      "types": "./dist/electronLog/index.d.mts",
+      "default": "./dist/electronLog/index.mjs"
     },
     "./pino": {
-      "require": {
-        "types": "./dist/cjs/pino/index.d.cts",
-        "default": "./dist/cjs/pino/index.cjs"
-      },
-      "import": {
-        "types": "./dist/esm/pino/index.d.ts",
-        "default": "./dist/esm/pino/index.mjs"
-      }
+      "types": "./dist/pino/index.d.mts",
+      "default": "./dist/pino/index.mjs"
     },
     "./winston": {
-      "require": {
-        "types": "./dist/cjs/winston/index.d.cts",
-        "default": "./dist/cjs/winston/index.cjs"
-      },
-      "import": {
-        "types": "./dist/esm/winston/index.d.ts",
-        "default": "./dist/esm/winston/index.mjs"
-      }
-    }
+      "types": "./dist/winston/index.d.mts",
+      "default": "./dist/winston/index.mjs"
+    },
+    "./package.json": "./package.json"
   },
+  "types": "dist/index.d.mts",
   "typesVersions": {
     "*": {
       "bunyan": [
-        "./dist/esm/bunyan/index.d.ts"
+        "./dist/bunyan/index.d.mts"
       ],
       "consola": [
-        "./dist/esm/consola/index.d.ts"
+        "./dist/consola/index.d.mts"
       ],
       "electronLog": [
-        "./dist/esm/electronLog/index.d.ts"
+        "./dist/electronLog/index.d.mts"
       ],
       "pino": [
-        "./dist/esm/pino/index.d.ts"
+        "./dist/pino/index.d.mts"
       ],
       "winston": [
-        "./dist/esm/winston/index.d.ts"
+        "./dist/winston/index.d.mts"
       ],
       "*": [
-        "./dist/esm/index.d.ts"
+        "./dist/index.d.mts"
       ]
     }
   },
+  "type": "module",
+  "sideEffects": false,
   "scripts": {
     "build": "tsdown",
     "test": "vitest run --coverage"
@@ -157,7 +122,7 @@
   },
   "packageManager": "pnpm@12.24.0",
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12.0"
   },
   "dependencies": {
     "@datadog/datadog-api-client": "^1.34.1"

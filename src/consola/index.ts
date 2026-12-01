@@ -1,7 +1,7 @@
 import type { Writable } from 'node:stream';
 import type { LogObject } from 'consola';
 import { DataDogWritableStream } from '../DataDogWritableStream.js';
-import type { LogStreamConfig } from '../types';
+import type { LogStreamConfig } from '../types/index.js';
 
 export const convertLevel = (level: number | string): string => {
   if (typeof level === 'string') return level;

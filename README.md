@@ -42,6 +42,12 @@ yarn add datadog-logger-integrations
 pnpm i datadog-logger-integrations
 ```
 
+### Requirements
+
+- Node.js 22.12 or above
+- The package is ESM only. `import` and `require` both work, because every supported Node.js version can `require()` an ES module
+- On older Node.js versions, use v1 (`npm i datadog-logger-integrations@1`)
+
 ## 💻 API
 
 - [Integrations](#Integrations)
