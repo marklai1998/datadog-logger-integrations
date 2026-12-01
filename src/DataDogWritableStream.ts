@@ -1,7 +1,7 @@
 import { Writable } from 'node:stream';
 import { client, v2 } from '@datadog/datadog-api-client';
 import type { LogMessageBuilder } from './types/index.js';
-import { parseStreamLine } from './utils/parseStreamLine';
+import { parseStreamLine } from './utils/parseStreamLine.js';
 
 export class DataDogWritableStream<
   T = Record<string, unknown>,

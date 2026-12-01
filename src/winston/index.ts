@@ -1,6 +1,6 @@
 import winston, { type LogEntry } from 'winston';
 import { DataDogWritableStream } from '../DataDogWritableStream.js';
-import type { LogStreamConfig } from '../types';
+import type { LogStreamConfig } from '../types/index.js';
 import { convertLevel } from '../utils/index.js';
 
 export const getDataDogStream = (config: LogStreamConfig<LogEntry>) =>
