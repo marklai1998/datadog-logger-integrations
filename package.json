@@ -120,7 +120,7 @@
       "optional": true
     }
   },
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.25.0",
   "engines": {
     "node": ">=22.12.0"
   },
